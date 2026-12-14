@@ -1,0 +1,25 @@
+BOMBONGO Credits
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Models & effects
+ithappy - Rigged deer model
+Epic Games - Unreal Engine vehicle template and base Niagara explosion effect
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Audio
+AudioPapkin - Forest ambience
+DRAGON-STUDIO - Deer sound
+floraphonic - Tyre screech
+WeLoveIndies - All other music and sound effects
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Fonts
+Fonts - SIL Open Font License 1.1
+DynaPuff - Toshi Omagari and Jennifer Daniel
+
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+Tools used - Unreal Engine 5.8, Blender and Aseprite
